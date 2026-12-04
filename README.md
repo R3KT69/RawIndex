@@ -11,7 +11,8 @@
 
 <br>
 
-<img width="1075" height="796" alt="image" src="https://github.com/user-attachments/assets/e30346fc-2874-4f57-a3a9-031cdde9c7ab" />
+<img width="1022" height="722" alt="image" src="https://github.com/user-attachments/assets/8d61f4a0-a4b2-4843-9bcb-fd3bfb5e0623" />
+
 
 
 </div>
